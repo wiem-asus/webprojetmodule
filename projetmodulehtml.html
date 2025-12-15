@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>boughattaswiem's_portfolio</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="scriptprojet.css">
+</head>
+<body>
+    <!-- Mobile Menu Toggle -->
+    <div class="menu-toggle" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="profile">
+            <img src="portfoliowiem.JPG" alt="Photo de profil">
+            <h1>Wiem Boughattas</h1>
+            <div class="social-links">
+                <a href="https://www.facebook.com/wiem.bghts.7/" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/wiem_boughattas/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/wiem-boughattas-a76261382" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#hero" class="active"><i class="fas fa-home"></i> Accueil</a></li>
+                <li><a href="#about"><i class="fas fa-user"></i> À propos</a></li>
+                <li><a href="#skills"><i class="fas fa-code"></i> Compétences</a></li>
+                <li><a href="#portfolio-competences"><i class="fas fa-briefcase"></i> Portfolio Compétences</a></li>
+                <li><a href="#resume"><i class="fas fa-file-alt"></i> CV</a></li>
+                <li><a href="#education"><i class="fas fa-graduation-cap"></i> Parcours Académique</a></li>
+                <li><a href="#projects"><i class="fas fa-code"></i> Projets</a></li>
+                <li><a href="#services"><i class="fas fa-handshake"></i> Services</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div>
+                <h2>Bonjour, C'est <span class="typed">Boughattas Wiem</span></h2>
+                <p>Élève ingénieur en première année d'informatique appliquée à l'ENISo</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2 class="section-title">À Propos</h2>
+            <div class="about-content">
+                <img src="wiem.png" alt="À propos">
+                <div class="about-info">
+                    <h3>Élève ingénieur en première année d'informatique appliquée à l'ENISo</h3>
+                    <p>Étudiante en informatique appliquée, je m'intéresse autant au développement logiciel qu'aux systèmes embarqués et au hardware. J'aime concevoir des solutions où le code rencontre la machine, en explorant les liens entre software, électronique et innovation technologique.</p>
+                    <ul class="info-list">
+                        <li><strong>Anniversaire:</strong> 03 Août 2004</li>
+                        <li><strong>Site Web:</strong> www.wiemboughattas.com</li>
+                        <li><strong>Téléphone:</strong> +216 28 575 413</li>
+                        <li><strong>Ville:</strong> Monastir, Tunisie</li>
+                        <li><strong>Âge:</strong> 21</li>
+                        <li><strong>Diplôme:</strong> Diplôme du concours national d'entrée aux écoles d'ingénieurs</li>
+                        <li><strong>Email:</strong> boughattaswiem@gmail.com</li>
+                        <li><strong>Freelance:</strong> Disponible</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2 class="section-title">Compétences</h2>
+            <div class="skills-container">
+                <div class="skill">
+                    <h4>CSS <span>90%</span></h4>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <h4>HTML <span>70%</span></h4>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 70%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <h4>JavaScript <span>60%</span></h4>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 60%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <h4>Langage C <span>100%</span></h4>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 100%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <h4>Python <span>70%</span></h4>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 70%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <h4>SQL <span>80%</span></h4>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Competences Section -->
+        <section id="portfolio-competences">
+            <h2 class="section-title">Portfolio Compétences</h2>
+            <div style="overflow-x:auto; margin-top:30px;">
+                <table style="width:100%; border-collapse:collapse; background:#fff; box-shadow:0 5px 20px rgba(0,0,0,0.1); border-radius:10px; overflow:hidden;">
+                    <thead style="background-color:var(--primary); color:#fff;">
+                        <tr>
+                            <th style="padding:15px; text-align:left;">Catégorie</th>
+                            <th style="padding:15px; text-align:left;">Compétences</th>
+                            <th style="padding:15px; text-align:center;">Niveau</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding:15px; border-bottom:1px solid #eee;">Langages de programmation</td>
+                            <td style="padding:15px; border-bottom:1px solid #eee;">C, Python, HTML, CSS, JavaScript</td>
+                            <td style="padding:15px; text-align:center; border-bottom:1px solid #eee;">Avancé</td>
+                        </tr>
+                        <tr>
+                            <td style="padding:15px; border-bottom:1px solid #eee;">Développement Web</td>
+                            <td style="padding:15px; border-bottom:1px solid #eee;">Création de sites dynamiques, conception d'interfaces modernes et responsives</td>
+                            <td style="padding:15px; text-align:center; border-bottom:1px solid #eee;">Avancé</td>
+                        </tr>
+                        <tr>
+                            <td style="padding:15px; border-bottom:1px solid #eee;">Systèmes embarqués</td>
+                            <td style="padding:15px; border-bottom:1px solid #eee;">Programmation Arduino, STM32, intégration de capteurs et communication série</td>
+                            <td style="padding:15px; text-align:center; border-bottom:1px solid #eee;">Intermédiaire</td>
+                        </tr>
+                        <tr>
+                            <td style="padding:15px; border-bottom:1px solid #eee;">Bases de données</td>
+                            <td style="padding:15px; border-bottom:1px solid #eee;">MySQL, SQLite, modélisation et gestion des données</td>
+                            <td style="padding:15px; text-align:center; border-bottom:1px solid #eee;">Intermédiaire</td>
+                        </tr>
+                        <tr>
+                            <td style="padding:15px; border-bottom:1px solid #eee;">Outils et environnements</td>
+                            <td style="padding:15px; border-bottom:1px solid #eee;">Git, VS Code, Linux, Arduino IDE</td>
+                            <td style="padding:15px; text-align:center; border-bottom:1px solid #eee;">Avancé</td>
+                        </tr>
+                        <tr>
+                            <td style="padding:15px; border-bottom:1px solid #eee;">Conception orientée objet</td>
+                            <td style="padding:15px; border-bottom:1px solid #eee;">UML, modélisation, conception d'architecture logicielle</td>
+                            <td style="padding:15px; text-align:center; border-bottom:1px solid #eee;">Intermédiaire</td>
+                        </tr>
+                        <tr>
+                            <td style="padding:15px;">Développement mobile</td>
+                            <td style="padding:15px;">Flutter, Android Studio, création d'applications mobiles basiques</td>
+                            <td style="padding:15px; text-align:center;">Débutant</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <h2 class="section-title">🎓 Parcours Académique</h2>
+            <div class="education-container">
+                <div class="education-item">
+                    <h3>Collège Pilote de Monastir, Tunisie</h3>
+                    <p>Admise au Concours National d'entrée aux Lycées Pilotes</p>
+                    <span>2016 - 2019<br><br></span>
+                </div>
+                <div class="education-item">
+                    <h3>Lycée Pilote de Monastir, Tunisie</h3>
+                    <p>Admise au baccalauréat en Mathématiques avec la mention Très Bien.</p>
+                    <span>2019 - 2023<br><br></span>
+                </div>
+                <div class="education-item">
+                    <h3>Institut Préparatoire aux Études d'Ingénieurs de Monastir, Tunisie</h3>
+                    <p>Admise au concours national d'entrée aux écoles d'ingénieurs</p>
+                    <span>2023 - 2025<br><br></span>
+                </div>
+                <div class="education-item">
+                    <h3>École Nationale d'Ingénieurs de Sousse</h3>
+                    <p>Spécialité : Informatique Appliquée</p>
+                    <span>2025 - 2028</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume">
+            <h2 class="section-title">CV</h2>
+            <div class="resume-content">
+                <div>
+                    <h3 style="color: var(--dark); margin-bottom: 20px;">Diplômes:</h3>
+                    <div class="resume-item">
+                        <h4>Baccalauréat Mathématiques</h4>
+                        <h5>2023</h5>
+                        <p>Obtention du baccalauréat avec mention Très Bien</p>
+                    </div>
+                    <div class="resume-item">
+                        <h4>Diplôme du concours national d'entrée aux écoles d'ingénieurs</h4>
+                        <h5>2025</h5>
+                        <p>Institut Préparatoire aux Études d'Ingénieurs de Monastir, Tunisie</p>
+                        <p>Spécialisation en Mathématiques-Physique</p>
+                    </div>
+                    <div class="resume-item">
+                        <h4>Diplôme en informatique appliquée</h4>
+                        <h5>2028</h5>
+                        <p>École Nationale d'Ingénieurs de Sousse, Tunisie</p>
+                        <p>Spécialisation en Informatique Appliquée</p>
+                    </div>
+                </div>
+                <div class="resume-column">
+                    <h3 style="color: var(--dark); margin-bottom: 20px;">Formations:</h3>
+                    <div class="resume-item">
+                        <h4>Formation en Arduino et ESP32</h4>
+                        <h5>2025</h5>
+                        <p>École Nationale d'Ingénieurs de Sousse, Tunisie</p>
+                        <p>Création d'un robot avec Arduino et ESP32</p>
+                    </div>
+                    <div class="resume-item">
+                        <h4>Formation en HTML, CSS, JavaScript</h4>
+                        <h5>2025</h5>
+                        <p>École Nationale d'Ingénieurs de Sousse, Sousse, Tunisie</p>
+                        <p>Création portfolio web avec HTML, CSS, JavaScript.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title">Mes projets</h2>
+            <div class="education-container">
+                <!-- PROJET 1 -->
+                <div class="education-item">
+                    <h4>Projet de Fin d'Études – Développement d'un Système Connecté</h4>
+                    <h5>2028</h5>
+                    <p>ENISo, Sousse</p>
+                    <p>Conception d'un prototype IoT combinant microcontrôleur STM32 et application web pour la visualisation des données en temps réel (C / Python / HTML / JavaScript).</p>
+                    <img src="projet1.png" alt="Prototype IoT STM32 avec interface web en temps réel" width="600" />
+                </div>
+
+                <!-- PROJET 2 -->
+                <div class="education-item">
+                    <h4>Projet Académique – Contrôle d'un Robot via Interface Python</h4>
+                    <h5>2027</h5>
+                    <p>ENISo</p>
+                    <p>Développement d'une interface de commande et communication série avec carte Arduino. Intégration capteurs et moteurs pour test de pilotage embarqué.</p>
+                    <img src="projet2.jpg" alt="Robot piloté via interface Python et carte Arduino" width="600" />
+                </div>
+
+                <!-- PROJET 3 - AVEC PHOTO ET VIDÉO -->
+                <div class="education-item">
+                    <h4>Mini-Projets & Travaux Pratiques</h4>
+                    <h5>2025 - 2026</h5>
+                    <p>ENISo</p>
+                    <p>Réalisation de projets en langage C, Python et SQL. Modélisation UML, conception orientée objet et création d'interfaces utilisateur avec Tkinter et Web.</p>
+                    
+                    <!-- PHOTO ET VIDÉO CÔTE À CÔTE -->
+                    <div style="display: flex; gap: 20px; margin-top: 20px; flex-wrap: wrap; justify-content: center;">
+                        <!-- Photo -->
+                        <img src="projet3.jpg" 
+                             alt="Mini-projets étudiants : C, Python, SQL et modélisation UML" 
+                             style="width: 48%; min-width: 280px; max-width: 500px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);" />
+                        
+                        <!-- Vidéo -->
+                        <video controls 
+                               style="width: 48%; min-width: 280px; max-width: 500px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                            <source src="projet3.mp4" type="video/mp4">
+                            <source src="projet3.webm" type="video/webm">
+                            Votre navigateur ne supporte pas la balise vidéo.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- Services Section -->
+        <section id="services">
+            <h2 class="section-title">Services</h2>
+            <div class="services-grid">
+                <div class="service-box">
+                    <i class="fas fa-microchip"></i>
+                    <h4>Développement Embarqué</h4>
+                    <p>Conception et programmation de systèmes embarqués basés sur Arduino et STM32, intégrant capteurs et actionneurs pour des applications connectées.</p>
+                </div>
+                <div class="service-box">
+                    <i class="fas fa-laptop-code"></i>
+                    <h4>Développement Logiciel</h4>
+                    <p>Création d'applications robustes en C, Python ou JavaScript, avec une attention particulière à la performance, la fiabilité et la maintenabilité du code.</p>
+                </div>
+                <div class="service-box">
+                    <i class="fas fa-globe"></i>
+                    <h4>Développement Web</h4>
+                    <p>Réalisation de sites et interfaces web modernes avec HTML, CSS et JavaScript, adaptés aux besoins des utilisateurs et aux standards actuels du web.</p>
+                </div>
+                <div class="service-box">
+                    <i class="fas fa-database"></i>
+                    <h4>Gestion et Intégration de Données</h4>
+                    <p>Conception de bases de données MySQL ou SQLite, intégration dans des projets web ou embarqués pour la collecte et l'exploitation de données.</p>
+                </div>
+                <div class="service-box">
+                    <i class="fas fa-cogs"></i>
+                    <h4>Prototypage et Tests</h4>
+                    <p>Développement, simulation et validation de prototypes technologiques – du code à la carte électronique – avec une approche expérimentale rigoureuse.</p>
+                </div>
+                <div class="service-box">
+                    <i class="fas fa-brain"></i>
+                    <h4>Apprentissage et Innovation</h4>
+                    <p>Veille technologique constante et exploration de nouvelles solutions logicielles ou matérielles pour rester à jour dans un environnement technologique en évolution.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section - FORMULAIRE AMÉLIORÉ -->
+        <section id="contact">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Localisation</h4>
+                            <p>Monastir, Tunisie</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>boughattaswiem@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p>+216 28 575 413</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Nom</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        
+                        <!-- NOUVEAU CHAMP TÉLÉPHONE -->
+                        <div class="form-group">
+                            <label for="phone">Téléphone (8 chiffres)</label>
+                            <input 
+                                type="tel" 
+                                id="phone" 
+                                placeholder="XX XXX XXX"
+                                pattern="[0-9]{8}"
+                                maxlength="8"
+                                required
+                                title="Veuillez entrer 8 chiffres (ex: 28575413)">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <input type="text" id="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Wiem Boughattas. Tous droits réservés.</p>
+    </footer>
+
+    <script src="projetjs.js"></script>
+</body>
+</html>
